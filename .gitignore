@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+
+# Secrets & environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local SQLite detection history databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Large UNSW-NB15 traffic CSV datasets (keep README & feature reference dictionary)
+dataset/*.csv
+!dataset/NUSW-NB15_features.csv
+!dataset/README.md
+
+# Trained ML model binaries & local runtime metadata (exceeds GitHub size limits)
+models/*.pkl
+models/*.joblib
+models/model_metadata.json
+!models/README.md
+
+# OS / IDE / temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
